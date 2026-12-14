@@ -82,5 +82,11 @@
       "block_cn_lang_browsers": false,
       "block_right_click": false
     }
+  },
+  "platform_customizations": {
+    "custom_css": [
+      "/* Reserve the product gallery height before the carousel sets it (mobile CLS fix, 2026-12-14) */ .product__media-list .flickity-viewport:not([style*=\"height\"]) {aspect-ratio: var(--largest-image-aspect-ratio, 1); }",
+      "/* Stop the gallery height animation that collapses the page on load (mobile CLS fix, 2026-12-14) */ .product__media-list .flickity-viewport {transition: none; }"
+    ]
   }
 }
